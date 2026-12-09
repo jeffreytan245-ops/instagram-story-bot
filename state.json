@@ -300,8 +300,14 @@
       "index": 0,
       "url": "https://raw.githubusercontent.com/jeffreytan245-ops/instagram-story-bot/main/media/opening-hours.mp4",
       "media_id": "17875684254647388"
+    },
+    {
+      "date": "2026-12-09",
+      "index": 0,
+      "url": "https://raw.githubusercontent.com/jeffreytan245-ops/instagram-story-bot/main/media/opening-hours.mp4",
+      "media_id": "18123721150753052"
     }
   ],
   "token_refreshed_at": "2026-12-04T06:00:42.970223+00:00",
-  "last_posted_date": "2026-12-08"
+  "last_posted_date": "2026-12-09"
 }
